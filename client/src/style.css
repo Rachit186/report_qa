@@ -1,0 +1,11 @@
+body { margin: 0; background: #eef3f1; color: #14302a; font: 16px/1.6 system-ui, sans-serif; }
+main { max-width: 42rem; margin: auto; padding: 2rem 1rem; }
+h1 { font-family: Georgia, serif; border-bottom: 3px double; }
+form { display: grid; gap: .6rem; margin-bottom: 1.5rem; }
+input, select, button { font: inherit; padding: .5rem; min-width: 0; }
+input[type=number] { width: 6rem; }
+button { background: #14302a; color: #fff; border: 0; cursor: pointer; }
+button:disabled { opacity: .5; }
+.error { color: #a3231b; }
+.answer, pre { white-space: pre-wrap; }
+pre { background: #fff; padding: .75rem; font-size: .85rem; }

@@ -1,0 +1,13 @@
+{
+  "name": "server",
+  "type": "module",
+  "scripts": { "start": "node index.js", "dev": "node --watch index.js" },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.10.0",
+    "multer": "^2.0.0",
+    "unpdf": "^1.0.0"
+  }
+}
