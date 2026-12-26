@@ -1,4 +1,14 @@
 # Report Q&A (MERN + RAG)
+Name: Rachit Jain
+Frontend: React, built with Vite, styled with plain CSS
+Backend: Node.js and Express
+Database: MongoDB Atlas, with Mongoose
+Search: Atlas Vector Search, to find the most relevant parts of a report
+AI: Google Gemini API, using gemini-embedding-001 for embeddings and gemini-3.5-flash-lite for answers (the default setting)
+File handling: Multer for PDF uploads and unpdf for text extraction
+Configuration: dotenv for API keys and the database connection
+Communication: REST API with JSON, plus multipart form data for uploads
+Technique: Retrieval-Augmented Generation (RAG)
 
 ## Run it
 1. Install Node.js 20 or newer.
